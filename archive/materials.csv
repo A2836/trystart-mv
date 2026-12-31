@@ -1,0 +1,21 @@
+﻿title,category,image,note,size,sha256
+唱片封面,封面与过程,art/cover.jpg,仰头侧脸定稿，4000 × 4000，RGB，72 dpi，无字。,1158882,519207882606d2e54ebce8244fcb330038a319d663895c4277d358eb618a632b
+跑步动作表,封面与过程,art/stride.jpg,16 个连续姿态，按行从左向右读。,261105,db3bebd1903ad470d3fb6fedead388b02df0a8e30fde63aa304fdb884ffd0ed1
+V8 色阶对照,封面与过程,art/compare.jpg,每行左为早期画面，右为统一蓝白剪影后的处理。,584980,f445eb48b1fd2f36d1645d25de30e8a28e8b6869015966b6c7dedf2fcd777f38
+V12 演奏特写,封面与过程,art/performance.jpg,表情、落键、拨片、指弹与鼓槌的检查样张。,699406,6e766b445fe18d6ede67085b6f2914fa2fa0030bc492aee22c3dc80ffcfbcf5a
+品丝修订,封面与过程,art/frets.png,检查琴颈两侧的收束和弦、品丝之间的关系。,623947,fe05c1d84b5b0e50923b84b6c2017423a10b78164fb25848559dfc4fdb6f1fc6
+仰头与合掌,原画,pv/public/portraits.png,透明原画。左为侧脸，右为闭眼正面。,1614954,943b9b3276d79b8b28ee019a505ea411cae7e49c410e8a61377e00a2e7813cb5
+站立与腾空,原画,pv/public/poses.png,站立、跨步、支撑、腾空。跨步姿势用于关节分层。,685501,dcad46cb51ae41755438cdf9195c689985b4c80a8ef84f8d2c638ae81db38530
+向星伸手,原画,pv/public/hand.png,透明原画。白昼与夜景共用同一只手的轮廓。,365857,e661a49fbcc152c9553ba69c0594d742d88544b069b912daeb2fa15461979a3a
+夜行入城,原画,pv/public/v7/city.png,城市、鞋尖、路口、车窗。第 21、24–26 镜。,2140277,fa5659d455cbedf3e485c1c10b1f8d899fa101911e4fdfeaf40c30f0fe87981a
+向光推门,原画,pv/public/v7/rise.png,瞳孔、阶梯、推门、抬头。阶梯为早期构图。,2185367,d1c17fc122fc145949b0f8ec6d03420cea58cfffa40c3c4a46cb41c86f1af700
+天台的风,原画,pv/public/v7/roof.png,天台、松手、合眼、回望。第 34、36、37、47 镜。,4398215,c4593d032d3765d83b29123a937275d4911ef18a6c47b8f3df2455aa56d8b0c2
+第一次站上舞台,原画,pv/public/v7/stage.png,场馆、歌唱、跃起、递光。跃起为早期构图。,2039833,07d6526247d28c9e43532f37efef140fc5f30736d680d2c856f2581ebca4a042
+观众的回应,原画,pv/public/v7/call.png,递麦、灯海、背影、嘴唇。第 106–109 镜。,2138202,8100a28cd380d25e9c80b0074723a188c9eb1a9bf9831479370010c9b2ddec90
+伸向观众,原画,pv/public/v7/coda.png,照片、接星、举拳、递星。举拳为早期构图。,2004427,a03188bcad3826519a3df53e96d5dec95323568c70d92240ce7c6113ca7c54e5
+V11 机位修订,原画,pv/public/v11.png,前三格用于第 33、41、119 镜。右下为过渡稿。,2186937,9a3fbf418cc87a7ff3c2b1ab712e45e2515bc167b5a510384afa25da6b8dba29
+主音吉他习作,原画,pv/public/solo/lead.png,过程稿。后续版本将演奏表情调整为专注与微笑。,2228679,dccabd8f624aa3d52bfa9b7447497ec8b8fe11b1183caa7375801470d93931f4
+节奏组,原画,pv/public/solo/rhythm.png,右上为俯视鼓组。其余保留作构图记录。,2192162,400b78df73c676c3a5f331eb27e4b86b96965099a4c94e4802eb817202230836
+按弦与键盘,原画,pv/public/solo/detail.png,右下为高音区手部。独立动画另见 Hands.tsx。,2263404,41f346aa00a216ff60ba4b5a7742412e51b4a6903d0fcc20910b32e2724709c6
+V12 乐手,原画,pv/public/solo/concert.png,眼神、键盘、鼓组、贝斯，留住眼睫与唇线。,2005913,89193851e1a90950b10cd19cd70c2c0e290ddcecef212b3ad808c0d5a3d603b7
+V12 吉他,原画,pv/public/solo/guitar.png,近景、半身、左手、闭眼独奏。右上已修正品丝。,2280849,3f105bb843c9b78a2f60aa520ac833be3accfc82eaa4c82111de23a646192a5e
