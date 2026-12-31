@@ -2,7 +2,9 @@
 
 **Tryband Feat.洛天依**　｜　MV 制作设定集与 Remotion 工程　｜　V12
 
-[![天依把星递向观众](frames/125.jpg)](book/TryStart.pdf)
+**[进入在线分镜与原画资料库 ↗](https://a2836.github.io/trystart-mv/)**　·　[在线翻阅设定集](https://a2836.github.io/trystart-mv/book/)　·　[下载离线版 ZIP](https://github.com/A2836/trystart-mv/archive/refs/heads/main.zip)
+
+[![天依把星递向观众](frames/125.jpg)](https://a2836.github.io/trystart-mv/)
 
 耳饰边的一颗星掉了下来。天依追着它跑过风雨，穿过夜城，走进舞台的光里。直到最后，她才把这颗星递给银幕前的人。
 
@@ -10,7 +12,9 @@
 
 ## 如何浏览
 
-**想找某一镜**　下载仓库 ZIP 并完整解压，双击根目录的 [index.html](index.html)。浏览器直接读取本地图片和数据，无需安装依赖。可以输入镜号 `097`、入点 `03:30:00`、歌词、场景或动作。点击一张图展开大图、时长、字幕和实现文件，用左右键翻页，Esc 关闭。GitHub 文件页只显示 HTML 源码。
+**想找某一镜**　打开[在线资料库](https://a2836.github.io/trystart-mv/)，输入镜号 `097`、入点 `03:30:00`、歌词、场景或动作。点击缩略图查看大图、时长、字幕和对应的源文件。用左右键翻页，Esc 关闭。
+
+**想离线浏览**　下载仓库 ZIP 并完整解压，双击根目录的 [index.html](index.html)。保留各目录的相对位置，浏览器就能直接读取图片和数据，无需安装依赖。
 
 **想看原画怎么变成成片**　切到「原画与过程」，查看 15 张 PNG 原画、跑步动作表、色阶对照、演奏特写、品丝修订和唱片封面。四格原画包含历史方案，镜头定稿以 [frames](frames) 里的 4K 成片抽帧为准。
 
@@ -32,7 +36,21 @@
 
 全片 **04:40**，180 BPM，24 fps，每拍 8 帧，共 840 拍、6,720 帧。画布为 3840 × 2160，上下保留遮幅。设定集第 6 和 14 页拆解跨镜运动，第 11–13 页拆解 57 镜器乐段。
 
-## 跑起来
+## 更新网站
+
+GitHub Pages 从 `main` 分支根目录直接发布静态文件。首页是 [index.html](index.html)，设定集是 [book/index.html](book/index.html)。在仓库的 **Settings → Pages → Build and deployment** 中选择 **Deploy from a branch → main → / (root)**。根目录的 `.nojekyll` 让 Pages 原样发布文件。
+
+只调整页面时，修改 HTML、[样式](archive/style.css) 或 [浏览脚本](archive/viewer.js) 即可。更新分镜或物料时，在仓库根目录运行以下命令，按需[重新生成 PDF](pv/README.md)。
+
+```sh
+python3 scripts/catalog.py
+python3 scripts/book.py
+python3 scripts/check.py
+```
+
+将修改和生成的文件一并提交到 `main`。在 **Actions → pages build and deployment** 查看发布进度，完成后打开[网站](https://a2836.github.io/trystart-mv/)检查图片和搜索。页面使用相对路径，无需启动 Remotion 或运行前端构建。
+
+## 运行 Remotion 工程
 
 建议使用 Node.js 22.18+ 或 24 LTS。在仓库根目录执行以下命令，再在 Studio 中选择 `MyComp`。
 
