@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TryStart · 分镜与原画资料库</title>
+<link rel="stylesheet" href="archive/style.css">
+<header>
+  <div class="wrap top">
+    <span><b>✦</b>　Tryband Feat.洛天依</span>
+    <nav><a href="book/TryStart.pdf">设定集 PDF ↗</a><a href="book/index.html">网页设定集</a><a href="archive/shots.csv" download>镜表 CSV ↓</a></nav>
+  </div>
+  <div class="wrap hero">
+    <img src="art/cover.jpg" alt="洛天依仰望蓝色四芒星">
+    <div><small>PRODUCTION ARCHIVE　/　VERSION 12</small>
+      <h1>TryStart</h1><p>把星递给你　<span>音乐影像制作档案</span></p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tools">
+    <div id="mode"><button aria-pressed="true">分镜</button><button aria-pressed="false">原画与过程</button></div>
+    <input type="search" placeholder="搜索镜号、歌词、场景或时间码" aria-label="搜索当前资料">
+  </div>
+  <div class="filter"><div id="filter"></div><small aria-live="polite" id="count"></small></div>
+  <div id="grid"></div>
+  <noscript>检索需要启用 JavaScript。也可直接下载顶部的 PDF 与 CSV。</noscript>
+</main>
+<footer class="wrap"><span>TryStart　/　180 BPM　·　24 FPS　·　04:40</span><a href="RIGHTS.md">版权与使用范围</a></footer>
+<dialog aria-labelledby="title">
+  <div class="bar"><span id="tag"></span><button id="close" aria-label="关闭">×</button></div>
+  <img id="pic" alt="">
+  <article><h2 id="title"></h2><p id="note"></p><p id="lyrics"></p>
+    <div id="info"></div></article>
+  <div class="bar bottom"><button id="prev">← 上一项</button><a id="link" target="_blank" rel="noopener">打开原图 ↗</a><button id="next">下一项 →</button></div>
+</dialog>
+<script src="archive/data.js"></script>
+<script src="archive/viewer.js"></script>
+</html>
